@@ -1,0 +1,20 @@
+[
+  {
+    "id": "fantasy-ember-gate",
+    "genre": "fantasy",
+    "title": "The Ember Gate",
+    "passage": "The old gate had not opened in three hundred years. Lyra pressed her palm to the runes, and they woke one by one, burning amber under the snow. Behind her, the mountain trembled, and a long shadow with folded wings slid across the valley."
+  },
+  {
+    "id": "scifi-last-signal",
+    "genre": "scifi",
+    "title": "The Last Signal",
+    "passage": "Station Meridian drifted above the dead planet, its lights flickering in a slow, patient rhythm. Commander Osei floated to the window. Far below, where the oceans used to be, a single blue beacon blinked back, answering a message no one had sent."
+  },
+  {
+    "id": "romantic-cliff-letter",
+    "genre": "romantic",
+    "title": "The Letter on the Cliff",
+    "passage": "She read his letter again at the edge of the cliff, the wind pulling at her shawl and the sea roaring below. The sky over the harbour was turning gold. If his ship came in tonight, she would be the first thing he saw."
+  }
+]
